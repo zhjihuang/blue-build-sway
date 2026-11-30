@@ -15,6 +15,7 @@ modules:
         - gnome-keyring
         - gnome-keyring-pam
         - gcr # Gnome crypto is required for gcr-ssh-agent.socket
+        - pinentry-gnome3
         # Notifications
         - mako
         # Launcher
