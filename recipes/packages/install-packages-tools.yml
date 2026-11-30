@@ -22,6 +22,10 @@ modules:
       - fzf                 # Fuzzy finding.
       - zoxide              # Quick navigation.
       - ImageMagick         # Font, HEIC, and JPEG XL preview.
+      - stow                # Dotfile manager.
+      # Display
+      # ================================
+      - brightnessctl
 - type: dnf
   repos:
     cleanup: true

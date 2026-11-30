@@ -7,40 +7,53 @@ modules:
       packages:
         - niri 
         # Login Manager
+        # ================================
         - cage
         - greetd
         - greetd-selinux
         - gtkgreet
         # Keyring
+        # ================================
         - gnome-keyring
         - gnome-keyring-pam
         - gcr # Gnome crypto is required for gcr-ssh-agent.socket
         # Notifications
+        # ================================
         - mako
         # Launcher
+        # ================================
         - fuzzel
         # Terminal Emulator
+        # ================================
         - xdg-terminal-exec
         - foot
         # Desktop Portals
+        # ================================
         - xdg-desktop-portal
         - xdg-desktop-portal-gtk
         - xdg-desktop-portal-gnome
         # Policykit
+        # ================================
         - mate-polkit
         # Xwayland
+        # ================================
         - xwayland-satellite
         # Lock Screen
+        # ================================
         - swayidle
         - swaylock
         # Clipboard
+        # ================================
         - clipman
         - wl-clipboard
         # Background
+        # ================================
         - swaybg
-        # Display
-        - brightnessctl
+        # Icons
+        # ================================
+        - papirus-icon-theme
         # Shell
+        # ================================
         - quickshell
       exclude:
         - alacritty # Dependency of niri
