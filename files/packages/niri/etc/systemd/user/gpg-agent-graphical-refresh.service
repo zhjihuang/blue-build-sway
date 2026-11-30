@@ -1,0 +1,11 @@
+[Unit]
+Description=Refresh gpg-agent after graphical session environment is ready
+PartOf=graphical-session.target
+After=graphical-session.target
+
+[Service]
+Type=oneshot
+ExecStart=/bin/sh -c 'systemctl --user --quiet is-active gpg-agent.service && systemctl --user try-restart gpg-agent.service || true'
+
+[Install]
+WantedBy=graphical-session.target

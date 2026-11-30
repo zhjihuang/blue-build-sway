@@ -101,5 +101,11 @@ modules:
       enabled:
         - gcr-ssh-agent.socket
         # grc 4+ will automatically create a link for SSH_AUTH_SOCK.
+
+  - type: systemd
+    user:
+      enabled:
+        - polkit-mate-agent.service
+        - gpg-agent-graphical-refresh.service
         - niri-runner 
         # Custom niri script runner.
