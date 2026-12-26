@@ -26,6 +26,9 @@ modules:
       # Display
       # ================================
       - brightnessctl
+      # Steam Hardware
+      # ================================
+      - steam-devices
 - type: dnf
   repos:
     cleanup: true
